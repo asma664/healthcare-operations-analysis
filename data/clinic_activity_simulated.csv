@@ -1,0 +1,25 @@
+Date,Department,Provider,Patient_Visits,Staff_Hours,Available_Hours,Total_Cost,Wait_Time_Min,Completed,Cancelled
+2026-01-02,Primary Care,Provider A,42,80,88,5200,24,40,2
+2026-01-03,Primary Care,Provider B,38,76,88,4900,28,36,2
+2026-01-05,Cardiology,Provider C,25,72,80,6800,35,23,2
+2026-01-06,Cardiology,Provider D,29,76,80,7100,32,27,2
+2026-01-07,Orthopedics,Provider E,31,80,88,6200,41,28,3
+2026-01-08,Orthopedics,Provider F,27,72,88,5700,38,25,2
+2026-01-09,Pediatrics,Provider G,45,84,88,4800,19,43,2
+2026-01-10,Pediatrics,Provider H,48,86,88,5100,22,46,2
+2026-01-12,Primary Care,Provider A,44,82,88,5300,25,42,2
+2026-01-13,Primary Care,Provider B,41,80,88,5100,27,39,2
+2026-01-14,Cardiology,Provider C,28,74,80,6900,36,26,2
+2026-01-15,Cardiology,Provider D,30,77,80,7200,34,28,2
+2026-01-16,Orthopedics,Provider E,34,82,88,6500,43,31,3
+2026-01-17,Orthopedics,Provider F,29,75,88,5900,40,27,2
+2026-01-19,Pediatrics,Provider G,47,85,88,5000,21,45,2
+2026-01-20,Pediatrics,Provider H,51,87,88,5300,24,48,3
+2026-01-21,Primary Care,Provider A,46,84,88,5500,26,44,2
+2026-01-22,Primary Care,Provider B,43,82,88,5200,29,41,2
+2026-01-23,Cardiology,Provider C,31,78,80,7300,38,29,2
+2026-01-24,Cardiology,Provider D,32,79,80,7500,37,30,2
+2026-01-26,Orthopedics,Provider E,36,84,88,6700,45,33,3
+2026-01-27,Orthopedics,Provider F,31,77,88,6100,42,29,2
+2026-01-28,Pediatrics,Provider G,49,86,88,5200,22,47,2
+2026-01-29,Pediatrics,Provider H,53,88,88,5500,26,50,3
